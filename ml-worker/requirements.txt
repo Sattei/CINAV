@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+redis
+python-multipart
+anthropic
+opencv-python-headless
+numpy
+Pillow
+torch
+torchvision
+transformers
+accelerate
+diffusers
+safetensors
+rembg
+onnxruntime-gpu

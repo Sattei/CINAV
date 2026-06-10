@@ -1,0 +1,1 @@
+"""Depth model scaffold."""

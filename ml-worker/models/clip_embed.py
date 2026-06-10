@@ -1,0 +1,1 @@
+"""CLIP embedding scaffold."""

@@ -1,0 +1,1 @@
+"""Relight model scaffold."""
