@@ -16,14 +16,15 @@ services:
     volumes:
       - model_cache:/root/.cache
       - uploads:/data/uploads
-    deploy:
-      resources:
-        reservations:
-          devices:
-            - driver: nvidia
-              count: 1
-              capabilities:
-                - gpu
+    # GPU reservation removed — add back once nvidia-container-toolkit is installed
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities:
+    #             - gpu
 
   orchestrator:
     build: ./orchestrator
